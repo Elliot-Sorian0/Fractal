@@ -134,7 +134,7 @@ class GraphWindow extends JFrame
 	{
 		super("Fractal Maker");
 		c = getContentPane();
-		c.add(new FractalPanel("Kosh", Color.white, Color.darkGray));
+		c.add(new FractalPanel("Kosh", Color.green, Color.black));
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setSize(600,520);
 	}
